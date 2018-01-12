@@ -7,3 +7,10 @@ To version control and spreadshit editition big files is difficult to maintain.
 
 * To split DELACF: chunks of ~2000 lines. <br/>Example: `grep -E "^a-m" DELAS.csv  | wc -l` (2332), `^[n-z]` (1745).
 
+## Graphs, didactic samples
+
+To test and to show convertion algorithms, use some basic samples... Need to check the most frequent ones...  Electing random ones:
+* [A011](https://github.com/datasets-br/unitex-pt-br/blob/master/dump/Inflection/A011.fst2)
+* [A001D026A53](https://github.com/datasets-br/unitex-pt-br/blob/master/dump/Inflection/A001D026A53.fst2)
+
+ 
