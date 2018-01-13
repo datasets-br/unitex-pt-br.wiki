@@ -13,4 +13,30 @@ To test and to show convertion algorithms, use some basic samples... Need to che
 * [A011](https://github.com/datasets-br/unitex-pt-br/blob/master/dump/Inflection/A011.fst2)
 * [A001D026A53](https://github.com/datasets-br/unitex-pt-br/blob/master/dump/Inflection/A001D026A53.fst2)
 
- 
+Most and less frequent graphs:  `select graph, count(*) as n from dataset.vw2_delas group by 1 order by 2 desc`
+
+
+graph        |  n   
+--------------------|------
+ A201               | 9984
+ N001               | 9402
+ V005               | 9381
+ N101               | 9053
+ A301               | 3856
+...|...
+ ADV                | 2628
+ N301               | 1730
+ N004+Pr            | 1723
+ A218               | 1702
+...
+ A201D081           |  739
+...
+ A001D024           |    1
+ A001D026A01        |    1
+...
+ A011               |    1
+ A038               |    1
+ A039               |    1
+... |...
+
+
