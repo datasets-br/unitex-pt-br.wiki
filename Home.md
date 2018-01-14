@@ -39,4 +39,9 @@ graph        |  n
  A039               |    1
 ... |...
 
+## Related issues at unitex-lingua
+
+* [#2 Transforming DELA into SQL or JSON](https://github.com/UnitexGramLab/unitex-lingua/issues/2)
+* [#3 Terminal command to convert all graphs?](https://github.com/UnitexGramLab/unitex-lingua/issues/3)
+* [#4 Transformation algorithm proposal, FST2 to JSON](https://github.com/UnitexGramLab/unitex-lingua/issues/4)
 
