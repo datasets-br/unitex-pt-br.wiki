@@ -6,7 +6,7 @@ A flexão do nomes próprios é outra questão a ser avaliada. Alguns nomes como
 
 ## Serviço de resolução 
 Dada uma forma, devolver sua canônica e todas as possíveis classificações. É o que faz o VOLP e demais sites. 
-E indicar as fontes: quais são os dicionários que consentem com o resultado apresentado.
+E indicar as fontes: quais são os dicionários que consentem com o resultado apresentado. Uma das principais fontes de "nomes consagrados" (empresas, sobrenomes, siglas, códios, etc. que são bastante sensíveis ao corpus adotado) é a Wikidata. No caso de prenomes e topônimos o IBGE.
 
 -----
 
