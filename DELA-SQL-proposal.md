@@ -49,6 +49,7 @@ one pair `commoms-exclusives` for each language. The `lang` field is the name (a
 
 The internal database identifiers must to use ... each DELA_source instance .. Examples: see CSV files. 
 
+Other datasets: Alphabet, Alphabet_sort, etc. all into the `info` JSONB field.
 
 ## The standard CSV files
 ...
