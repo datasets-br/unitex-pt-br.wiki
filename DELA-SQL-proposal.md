@@ -43,13 +43,15 @@ Even with no `urn:lang` [namespace defined at IANA](https://www.iana.org/assignm
 ## The DELA_source table
 The standard  input CSV files are transformed into JSONb fields, 
 
-![](https://yuml.me/28a93418.png)
+![](https://yuml.me/73250f50.png)
 
 one pair `commoms-exclusives` for each language. The `lang` field is the name (as naming conventions above), `lang_id` an internal serial indentifier, and 
 
 The internal database identifiers must to use ... each DELA_source instance .. Examples: see CSV files. 
 
 Other datasets: Alphabet, Alphabet_sort, etc. all into the `info` JSONB field.
+
+If DELA_source table will be reused for VIEWS in the system, the separation into `commons` as an text array, `exclusives` as JSONb array of objects, and `info` for metadata in JSONb.
 
 ## The standard CSV files
 ...
