@@ -47,10 +47,19 @@ The standard  input CSV files are transformed into JSONb fields,
 
 one pair `commoms-exclusives` for each language. The `lang` field is the name (as naming conventions above), `lang_id` an internal serial indentifier, and 
 
-The internal database identifiers must to use ...
+The internal database identifiers must to use ... each DELA_source instance .. Examples: see CSV files. 
+
 
 ## The standard CSV files
 ...
+
+Folder structure: 
+
+`data/pt`,   `data/pt/pt-BR`, `data/pt/pt-BR/2009`, ... 
+
+* `pt-BR`: DELA_SRC-commons.csv   DELA_SRC-exclusives.csv .. can be empty, depends on the DELAS-commom.csv in the root folder. 
+
+* `pt-PT`: 
 
 ## The efficient SQL internal representation
 ...
@@ -59,11 +68,14 @@ The internal database identifiers must to use ...
 ## UML class diagrams
 
 ``` 
-[DELA_source|lg_id; lang_urn text;  info jsonb]
+[DELA_source|lg_id serial; lang_urn text;  info jsonb]
+[DELAS_commom|id;is_commom;langref_id; lemma; graphs{bg:cornsilk}]
 
 [DELA_source]<>info.commons---1..*[Commom|lemma]
 [DELA_source]<>info.exclusives---*[Exclusive|lemma;graphs]
-[Commom]*---lang 1>[DELAS_commom|id;is_commom;langref_id; lemma; graphs{bg:cornsilk}]
+
+[Commom]*---1>[DELAS_commom]
+[DELA_source]*---lang>[DELAS_commom]
 ```
 
 
