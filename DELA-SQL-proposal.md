@@ -81,4 +81,6 @@ Folder structure:
 [DELA_source]*---lang>[DELAS_commom]
 ```
 
+## Endorsements 
 
+Global endorsements are given indirectly by dictionaries. Direct endorsements are necessary complement for problemadic itens in DELA_commom ... Ensorsements also must used to select  corpus and its items.
